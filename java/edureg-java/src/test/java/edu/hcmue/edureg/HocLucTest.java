@@ -10,7 +10,7 @@ class HocLucTest {
     @ParameterizedTest(name = "diem={0} => {1}")
     @CsvSource({
         "-0.01, 'Không hợp lệ'",
-        "0.0, Khá",
+        "0.0, Yếu",
         "1.99, Yếu",
         "2.0, 'Trung bình'",
         "2.49, 'Trung bình'",
